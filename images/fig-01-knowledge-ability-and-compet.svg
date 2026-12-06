@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Knowledge, Ability and Competency as three steps</title>
+  <desc>A three-step staircase. Step one is Knowledge, tested by questions. Step two is Ability, shown on realistic tasks in a controlled setting. Step three is Competency, shown in real work over time, assessed in context.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="290" width="220" height="110" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <rect x="290" y="210" width="220" height="190" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <rect x="540" y="130" width="220" height="270" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="150" y="330" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Knowledge</text>
+  <text x="150" y="360" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Knows and understands</text>
+  <text x="400" y="260" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Ability</text>
+  <text x="400" y="290" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Does a realistic task</text>
+  <text x="400" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">in a controlled setting</text>
+  <text x="650" y="190" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Competency</text>
+  <text x="650" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Performs to a level</text>
+  <text x="650" y="242" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">in real work, over time</text>
+  <text x="400" y="60" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Three steps, and this course designs assessment for the third</text>
+  <line x1="40" y1="400" x2="760" y2="400" stroke="#D8E2E9" stroke-width="2"/>
+</svg>

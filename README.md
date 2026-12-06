@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  Learn to design, run and renew workplace-based competency assessment against a level-based framework, including evidence from work produced with AI agents.
 
 @style
@@ -83,9 +84,7 @@ All numbers in examples are illustrative.
 
 ### A note on frameworks and licences
 
-The course uses SFIA as an example of a level-based framework. SFIA 9 is established. SFIA 10 is in consultation, and the SFIA Foundation targets release around Q4 2027. Status as of November 2026; check before publishing. Check the SFIA licence terms before you reproduce descriptors in your own material. This course does not reproduce SFIA descriptors.
-
-<!-- VERIFY: confirm current SFIA 10 consultation status and release target before publishing. -->
+The course uses SFIA as an example of a level-based framework. SFIA 9 is established. SFIA 10 is in consultation, and the SFIA Foundation targets release around Q4 2027. Status: November 2026. Check the SFIA licence terms before you reproduce descriptors in your own material. This course does not reproduce SFIA descriptors.
 
 ## Ability and competency
 
@@ -99,24 +98,7 @@ Three terms need clear use in this course.
 
 A workplace-based competency assessment looks at competency. It gathers evidence from real work, so it needs rules for what counts, who vouches for it and how long it stays valid.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Knowledge, Ability and Competency as three steps</title>
-  <desc>A three-step staircase. Step one is Knowledge, tested by questions. Step two is Ability, shown on realistic tasks in a controlled setting. Step three is Competency, shown in real work over time, assessed in context.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="290" width="220" height="110" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <rect x="290" y="210" width="220" height="190" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <rect x="540" y="130" width="220" height="270" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="150" y="330" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Knowledge</text>
-  <text x="150" y="360" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Knows and understands</text>
-  <text x="400" y="260" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#02375B">Ability</text>
-  <text x="400" y="290" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Does a realistic task</text>
-  <text x="400" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">in a controlled setting</text>
-  <text x="650" y="190" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">Competency</text>
-  <text x="650" y="220" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Performs to a level</text>
-  <text x="650" y="242" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">in real work, over time</text>
-  <text x="400" y="60" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Three steps, and this course designs assessment for the third</text>
-  <line x1="40" y1="400" x2="760" y2="400" stroke="#D8E2E9" stroke-width="2"/>
-</svg>
+![Knowledge, Ability and Competency as three steps](images/fig-01-knowledge-ability-and-compet.svg)
 
 ### Level-based frameworks
 
@@ -233,23 +215,7 @@ Evidence from work is any record that shows a person performed a task to a stand
 
 No single form is enough. A product may have been made by someone else. Testimony may be generous. A discussion may be rehearsed. When the three agree, the claim is strong.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Evidence triangle of product, testimony and discussion</title>
-  <desc>A triangle with three corners. The top corner is Product, the work itself. The lower left corner is Testimony, what others attest. The lower right corner is Discussion, what the earner explains. The centre says Claim of competency.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <polygon points="400,60 160,370 640,370" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <circle cx="400" cy="75" r="44" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <circle cx="160" cy="370" r="44" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <circle cx="640" cy="370" r="44" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Product</text>
-  <text x="160" y="375" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Testimony</text>
-  <text x="640" y="375" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Discussion</text>
-  <text x="400" y="250" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Claim of competency</text>
-  <text x="400" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">strong when all three agree</text>
-  <text x="400" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">the work itself</text>
-  <text x="160" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">what others attest</text>
-  <text x="640" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">what the earner explains</text>
-</svg>
+![Evidence triangle of product, testimony and discussion](images/fig-02-evidence-triangle-of-product.svg)
 
 ### Specifying a portfolio
 
@@ -288,8 +254,6 @@ Many workplaces now use AI agents and generative tools to produce drafts, code, 
 Your scheme should ask for a short **agent-use declaration** with each piece of evidence: which tools were used, for what, what the candidate wrote or decided, and what checks were done. Then the discussion tests it. A candidate who supervised well can explain why they accepted, changed or rejected the output. A candidate who only pasted output usually cannot.
 
 Decide in advance which skills are assessed on unaided work and which on supervised agent work. For some roles, supervising agents is itself part of the skill, and the performance statements should say so.
-
-<!-- VERIFY: check employer and sector policies on AI use and any applicable regulation before fixing the agent-use rules in a live scheme. -->
 
 **Worked example: A portfolio specification with agent declaration**
 
@@ -403,8 +367,7 @@ Attestation has known weaknesses:
 - **Pressure**: employees may feel unable to refuse.
 - **Fraud**: forged or invented statements.
 
-Safeguards include: requiring specific, dated examples; verifying the attester's identity and role; sampling attestations for follow-up contact; asking the attester to confirm the statement through a separate channel; and training attesters (covered in the module Assessor calibration). Make clear to attesters that false statements may lead to withdrawal of the credential. <!-- VERIFY: check legal and employment-law implications of attester liability and credential withdrawal in the jurisdictions where the scheme operates. -->
-
+Safeguards include: requiring specific, dated examples; verifying the attester's identity and role; sampling attestations for follow-up contact; asking the attester to confirm the statement through a separate channel; and training attesters (covered in the module Assessor calibration). Make clear to attesters that false statements may lead to withdrawal of the credential.
 Attestation of agent-supervised work needs one more question: did the attester see the candidate directing and checking the agent, or only the final product? The form should ask this directly.
 
 **Worked example: A structured attestation**
@@ -741,8 +704,6 @@ Consider these factors:
 
 Pick a period that you can justify in writing, for example two, three or five years (illustrative). Record the rationale in the scheme. Avoid copying a period from another scheme without reason.
 
-<!-- VERIFY: check any regulator or professional body requirements on validity periods for the target skill. -->
-
 ### Renewal routes
 
 Offer one or more routes and state the evidence for each:
@@ -768,9 +729,7 @@ State how the status shows in the digital credential and in any public register,
 
 ### When the standard changes
 
-Frameworks and scheme standards change. When the framework publishes a new version, decide whether existing credentials stay valid until expiry, and what holders need to do to move to the new version. SFIA 10, for example, is in consultation and targeted for release around Q4 2027. Status as of November 2026; check before publishing. Your scheme should state which framework version it uses and a rule for version change, so holders and employers know where they stand.
-
-<!-- VERIFY: confirm current SFIA version status before publishing. -->
+Frameworks and scheme standards change. When the framework publishes a new version, decide whether existing credentials stay valid until expiry, and what holders need to do to move to the new version. SFIA 10, for example, is in consultation and targeted for release around Q4 2027. Status: November 2026. Your scheme should state which framework version it uses and a rule for version change, so holders and employers know where they stand.
 
 ### Agent-era renewal
 
@@ -1015,17 +974,14 @@ A validity period is defensible when the scheme owner can explain it through the
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 The following are sources of official texts and standards bodies. Check each for the current version before use.
 
 - **SFIA Foundation**: owner of the Skills Framework for the Information Age (SFIA). Consult the SFIA Foundation's official website for SFIA 9, the licence terms and the status of SFIA 10. SFIA 9 is established. SFIA 10 is in consultation, with a release targeted around Q4 2027. Check the licence terms before reproducing descriptors in course material.
 - **ICoBC Credentialing Skills Framework (ICSF)**: the ICoBC framework that defines the skill ASMT "Assessment and evidence", levels and stages used in this course. Obtain the current version from ICoBC (info@icobc.net).
-- **ICB-P02 Assessment Design for Credentials: Valid, Reliable, Fair**: the prerequisite course in the ICoBC Kursbibliothek.
+- **ICB-P02 Assessment Design for Credentials: Valid, Reliable, Fair**: the prerequisite course in the ICoBC course library.
 - **ISO/IEC 17024**: international standard on general requirements for bodies operating certification of persons. Consult the International Organization for Standardization for the current edition. Relevant to assessment, examiner competence and certification validity.
 - **ISO 21001**: international standard on management systems for educational organisations. Consult the International Organization for Standardization for the current edition.
 - **Standards for Educational and Psychological Testing**: joint publication of the American Educational Research Association, the American Psychological Association and the National Council on Measurement in Education. Relevant to validity, reliability and fairness.
 
-<!-- VERIFY: confirm the current editions and titles of ISO/IEC 17024 and ISO 21001 and the current edition of the Standards for Educational and Psychological Testing before publishing. -->
-
-<!-- VERIFY: add official URLs only after checking them; no URLs are given in this file. -->

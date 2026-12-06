@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Evidence triangle of product, testimony and discussion</title>
+  <desc>A triangle with three corners. The top corner is Product, the work itself. The lower left corner is Testimony, what others attest. The lower right corner is Discussion, what the earner explains. The centre says Claim of competency.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <polygon points="400,60 160,370 640,370" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <circle cx="400" cy="75" r="44" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <circle cx="160" cy="370" r="44" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <circle cx="640" cy="370" r="44" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Product</text>
+  <text x="160" y="375" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Testimony</text>
+  <text x="640" y="375" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Discussion</text>
+  <text x="400" y="250" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Claim of competency</text>
+  <text x="400" y="275" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">strong when all three agree</text>
+  <text x="400" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">the work itself</text>
+  <text x="160" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">what others attest</text>
+  <text x="640" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">what the earner explains</text>
+</svg>
